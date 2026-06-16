@@ -241,9 +241,30 @@ export default function App() {
             </button>
           </form>
 
-          <div style={{ marginTop: '20px', textAlign: 'center', fontSize: '12px', color: 'var(--text-secondary)' }}>
-            Offline SQLite Environment • Admin Privileged Mode
-          </div>
+<div
+  style={{
+    marginTop: '20px',
+    textAlign: 'center',
+    fontSize: '12px',
+    color: 'var(--text-secondary)',
+  }}
+>
+  Admin Privileged Mode
+  <br />
+  Powered by{' '}
+  <a
+    href="https://geethanuradha.github.io/"
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{
+      color: 'var(--primary-color)',
+      textDecoration: 'none',
+      fontWeight: 'bold',
+    }}
+  >
+    Anusys
+  </a>
+</div>
         </div>
       </div>
     );
